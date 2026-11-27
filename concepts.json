@@ -1,0 +1,916 @@
+[
+  {
+    "id": "comida",
+    "nome": "comida",
+    "aliases": [
+      "comida",
+      "alimento",
+      "alimentos",
+      "alimentacao",
+      "comer",
+      "refeicao",
+      "refeicoes",
+      "lanche",
+      "comidas"
+    ],
+    "tipo": "cotidiano",
+    "definicao": "Comida é aquilo que as pessoas consomem para obter energia e nutrientes. Pode incluir frutas, verduras, arroz, feijão, pães, ovos e muitos outros alimentos.",
+    "funcao": "A comida fornece energia e nutrientes que ajudam o corpo a funcionar, crescer e se manter saudável.",
+    "exemplos": [
+      "arroz e feijão",
+      "frutas",
+      "verduras",
+      "pães",
+      "ovos"
+    ],
+    "relacionados": [
+      "saude",
+      "nutricao",
+      "agua"
+    ]
+  },
+  {
+    "id": "saude",
+    "nome": "saúde",
+    "aliases": [
+      "saúde",
+      "saude",
+      "saudavel",
+      "saudáveis",
+      "bem estar",
+      "corpo",
+      "cuidar do corpo"
+    ],
+    "tipo": "cotidiano",
+    "definicao": "Saúde envolve bem-estar físico, mental e social, e não apenas a ausência de doenças.",
+    "funcao": "Cuidar da saúde ajuda a manter o corpo e a mente funcionando bem no dia a dia.",
+    "exemplos": [
+      "alimentação variada",
+      "sono adequado",
+      "atividade física",
+      "acompanhamento profissional"
+    ],
+    "relacionados": [
+      "comida",
+      "sono",
+      "exercicio",
+      "agua"
+    ]
+  },
+  {
+    "id": "agua",
+    "nome": "água",
+    "aliases": [
+      "água",
+      "agua",
+      "beber agua",
+      "hidratacao",
+      "liquido"
+    ],
+    "tipo": "natureza",
+    "definicao": "Água é uma substância formada por moléculas H₂O e é essencial para a vida conhecida.",
+    "funcao": "A água participa de processos do organismo, ajuda a regular a temperatura e é importante para os ecossistemas.",
+    "exemplos": [
+      "rios",
+      "lagos",
+      "chuva",
+      "água potável"
+    ],
+    "relacionados": [
+      "saude",
+      "natureza",
+      "comida"
+    ]
+  },
+  {
+    "id": "amizade",
+    "nome": "amizade",
+    "aliases": [
+      "amizade",
+      "amigo",
+      "amiga",
+      "amigos",
+      "amizades"
+    ],
+    "tipo": "relacoes",
+    "definicao": "Amizade é uma relação de carinho, confiança, respeito e companheirismo entre pessoas.",
+    "funcao": "Uma amizade pode oferecer apoio, convivência, troca de ideias e momentos compartilhados.",
+    "exemplos": [
+      "ouvir com atenção",
+      "ajudar quando possível",
+      "respeitar diferenças"
+    ],
+    "relacionados": [
+      "respeito",
+      "familia",
+      "amor"
+    ]
+  },
+  {
+    "id": "familia",
+    "nome": "família",
+    "aliases": [
+      "família",
+      "familia",
+      "mae",
+      "mãe",
+      "pai",
+      "irmao",
+      "irmã",
+      "parentes",
+      "familias"
+    ],
+    "tipo": "relacoes",
+    "definicao": "Família é um grupo de pessoas ligadas por parentesco, cuidado, convivência ou vínculos afetivos.",
+    "funcao": "As famílias podem oferecer cuidado, apoio, convivência e aprendizagem ao longo da vida.",
+    "exemplos": [
+      "pais e filhos",
+      "avós",
+      "irmãos",
+      "familiares por afeto"
+    ],
+    "relacionados": [
+      "amizade",
+      "amor",
+      "respeito"
+    ]
+  },
+  {
+    "id": "amor",
+    "nome": "amor",
+    "aliases": [
+      "amor",
+      "amar",
+      "carinho",
+      "afeto"
+    ],
+    "tipo": "relacoes",
+    "definicao": "Amor é um sentimento de afeto, cuidado, vínculo e consideração por alguém ou algo.",
+    "funcao": "O amor pode fortalecer vínculos e motivar atitudes de cuidado, respeito e apoio.",
+    "exemplos": [
+      "carinho",
+      "atenção",
+      "cuidado",
+      "companheirismo"
+    ],
+    "relacionados": [
+      "amizade",
+      "familia",
+      "respeito"
+    ]
+  },
+  {
+    "id": "respeito",
+    "nome": "respeito",
+    "aliases": [
+      "respeito",
+      "respeitar",
+      "educacao",
+      "consideracao"
+    ],
+    "tipo": "relacoes",
+    "definicao": "Respeito é reconhecer o valor, os direitos, os limites e as diferenças das outras pessoas.",
+    "funcao": "O respeito ajuda a construir relações mais seguras, justas e cooperativas.",
+    "exemplos": [
+      "escutar sem interromper",
+      "respeitar opiniões",
+      "cumprir combinados"
+    ],
+    "relacionados": [
+      "amizade",
+      "familia",
+      "amor"
+    ]
+  },
+  {
+    "id": "roblox",
+    "nome": "Roblox",
+    "aliases": [
+      "roblox",
+      "roblox studio",
+      "jogo roblox"
+    ],
+    "tipo": "jogos",
+    "definicao": "Roblox é uma plataforma online onde pessoas podem jogar experiências criadas por usuários e desenvolver seus próprios jogos.",
+    "funcao": "A plataforma permite explorar jogos, interagir com outras pessoas e criar experiências usando o Roblox Studio.",
+    "exemplos": [
+      "jogos de aventura",
+      "simuladores",
+      "experiências criadas pela comunidade"
+    ],
+    "relacionados": [
+      "programacao",
+      "jogos",
+      "computador"
+    ]
+  },
+  {
+    "id": "minecraft",
+    "nome": "Minecraft",
+    "aliases": [
+      "minecraft",
+      "mine",
+      "minecraft jogo"
+    ],
+    "tipo": "jogos",
+    "definicao": "Minecraft é um jogo de exploração e construção em um mundo formado por blocos.",
+    "funcao": "O jogo permite explorar ambientes, coletar recursos, construir estruturas e criar mecanismos.",
+    "exemplos": [
+      "modo sobrevivência",
+      "modo criativo",
+      "construções",
+      "redstone"
+    ],
+    "relacionados": [
+      "jogos",
+      "criatividade",
+      "computador"
+    ]
+  },
+  {
+    "id": "jogos",
+    "nome": "jogos",
+    "aliases": [
+      "jogos",
+      "jogo",
+      "videogame",
+      "games",
+      "game"
+    ],
+    "tipo": "entretenimento",
+    "definicao": "Jogos são atividades com regras e objetivos, feitas para entretenimento, aprendizagem, competição ou interação.",
+    "funcao": "Jogos podem divertir, estimular estratégias, criatividade e cooperação, dependendo de como são usados.",
+    "exemplos": [
+      "jogos de tabuleiro",
+      "videogames",
+      "esportes",
+      "jogos educativos"
+    ],
+    "relacionados": [
+      "roblox",
+      "minecraft",
+      "computador"
+    ]
+  },
+  {
+    "id": "inteligencia_artificial",
+    "nome": "inteligência artificial",
+    "aliases": [
+      "inteligência artificial",
+      "inteligencia artificial",
+      "ia",
+      "artificial intelligence",
+      "chatbot",
+      "inteligencia"
+    ],
+    "tipo": "tecnologia",
+    "definicao": "Inteligência artificial é uma área da computação que desenvolve sistemas capazes de executar tarefas como reconhecer padrões, compreender linguagem e gerar conteúdo.",
+    "funcao": "Sistemas de IA podem ajudar a analisar informações, responder perguntas, reconhecer imagens e automatizar tarefas.",
+    "exemplos": [
+      "assistentes virtuais",
+      "reconhecimento de voz",
+      "tradução automática",
+      "geração de texto"
+    ],
+    "relacionados": [
+      "programacao",
+      "computador",
+      "dados"
+    ]
+  },
+  {
+    "id": "programacao",
+    "nome": "programação",
+    "aliases": [
+      "programação",
+      "programacao",
+      "programar",
+      "codigo",
+      "codar",
+      "desenvolvimento de software"
+    ],
+    "tipo": "tecnologia",
+    "definicao": "Programação é o processo de escrever instruções que um computador pode executar.",
+    "funcao": "A programação permite criar sites, aplicativos, jogos, ferramentas e sistemas.",
+    "exemplos": [
+      "JavaScript",
+      "Python",
+      "Lua",
+      "HTML e CSS"
+    ],
+    "relacionados": [
+      "computador",
+      "roblox",
+      "inteligencia_artificial"
+    ]
+  },
+  {
+    "id": "computador",
+    "nome": "computador",
+    "aliases": [
+      "computador",
+      "pc",
+      "desktop",
+      "notebook",
+      "laptop"
+    ],
+    "tipo": "tecnologia",
+    "definicao": "Computador é um dispositivo eletrônico que processa dados e executa programas.",
+    "funcao": "Um computador pode ser usado para estudar, trabalhar, criar conteúdo, programar, jogar e se comunicar.",
+    "exemplos": [
+      "PC de mesa",
+      "notebook",
+      "servidor"
+    ],
+    "relacionados": [
+      "programacao",
+      "internet",
+      "jogos"
+    ]
+  },
+  {
+    "id": "internet",
+    "nome": "internet",
+    "aliases": [
+      "internet",
+      "web",
+      "online",
+      "rede mundial"
+    ],
+    "tipo": "tecnologia",
+    "definicao": "A internet é uma rede mundial que conecta dispositivos para trocar informações e acessar serviços.",
+    "funcao": "Ela permite visitar sites, enviar mensagens, assistir vídeos, jogar online e compartilhar arquivos.",
+    "exemplos": [
+      "sites",
+      "e-mail",
+      "chamadas online",
+      "jogos multiplayer"
+    ],
+    "relacionados": [
+      "computador",
+      "site",
+      "seguranca"
+    ]
+  },
+  {
+    "id": "site",
+    "nome": "site",
+    "aliases": [
+      "site",
+      "website",
+      "pagina da internet",
+      "pagina web",
+      "página"
+    ],
+    "tipo": "tecnologia",
+    "definicao": "Um site é um conjunto de páginas e recursos relacionados, acessíveis por um endereço na internet.",
+    "funcao": "Um site pode apresentar informações, oferecer serviços, mostrar projetos ou permitir interações.",
+    "exemplos": [
+      "portfólio",
+      "loja virtual",
+      "blog",
+      "página de notícias"
+    ],
+    "relacionados": [
+      "internet",
+      "html",
+      "css",
+      "javascript"
+    ]
+  },
+  {
+    "id": "html",
+    "nome": "HTML",
+    "aliases": [
+      "html",
+      "estrutura de site"
+    ],
+    "tipo": "tecnologia",
+    "definicao": "HTML é a linguagem de marcação usada para estruturar o conteúdo de páginas da web.",
+    "funcao": "Ele organiza títulos, parágrafos, imagens, links, formulários e outras partes de uma página.",
+    "exemplos": [
+      "títulos",
+      "parágrafos",
+      "links",
+      "imagens"
+    ],
+    "relacionados": [
+      "site",
+      "css",
+      "javascript"
+    ]
+  },
+  {
+    "id": "css",
+    "nome": "CSS",
+    "aliases": [
+      "css",
+      "estilo de site",
+      "estilizacao"
+    ],
+    "tipo": "tecnologia",
+    "definicao": "CSS é a linguagem usada para definir a aparência e o layout de páginas da web.",
+    "funcao": "Ele controla cores, fontes, espaçamentos, tamanhos, alinhamentos e adaptação a diferentes telas.",
+    "exemplos": [
+      "cores",
+      "bordas",
+      "animações",
+      "layouts"
+    ],
+    "relacionados": [
+      "site",
+      "html",
+      "javascript"
+    ]
+  },
+  {
+    "id": "javascript",
+    "nome": "JavaScript",
+    "aliases": [
+      "javascript",
+      "js"
+    ],
+    "tipo": "tecnologia",
+    "definicao": "JavaScript é uma linguagem de programação muito usada para adicionar interatividade a sites e aplicações.",
+    "funcao": "Ela pode responder a cliques, validar formulários, atualizar conteúdo e conversar com serviços.",
+    "exemplos": [
+      "menus interativos",
+      "jogos no navegador",
+      "formulários dinâmicos"
+    ],
+    "relacionados": [
+      "site",
+      "html",
+      "css",
+      "programacao"
+    ]
+  },
+  {
+    "id": "comida_saudavel",
+    "nome": "alimentação equilibrada",
+    "aliases": [
+      "alimentação equilibrada",
+      "comida saudavel",
+      "alimentacao saudavel",
+      "alimentação saudável",
+      "comer bem",
+      "nutricao"
+    ],
+    "tipo": "cotidiano",
+    "definicao": "Uma alimentação equilibrada combina diferentes grupos de alimentos e considera as necessidades de cada pessoa.",
+    "funcao": "Ela ajuda a fornecer os nutrientes e a energia necessários ao organismo.",
+    "exemplos": [
+      "frutas e verduras",
+      "leguminosas como feijão",
+      "cereais",
+      "fontes de proteína"
+    ],
+    "relacionados": [
+      "comida",
+      "saude",
+      "agua"
+    ]
+  },
+  {
+    "id": "sono",
+    "nome": "sono",
+    "aliases": [
+      "sono",
+      "dormir",
+      "descanso",
+      "dormida"
+    ],
+    "tipo": "cotidiano",
+    "definicao": "Sono é um estado natural de repouso importante para o funcionamento do corpo e do cérebro.",
+    "funcao": "O sono participa da recuperação física, da memória, da aprendizagem e da regulação do organismo.",
+    "exemplos": [
+      "manter horários regulares",
+      "ter um ambiente confortável",
+      "reduzir distrações antes de dormir"
+    ],
+    "relacionados": [
+      "saude"
+    ]
+  },
+  {
+    "id": "exercicio",
+    "nome": "exercício físico",
+    "aliases": [
+      "exercício físico",
+      "exercicio",
+      "atividade fisica",
+      "treino",
+      "exercicios"
+    ],
+    "tipo": "cotidiano",
+    "definicao": "Exercício físico é uma atividade corporal planejada e repetida para desenvolver ou manter capacidades físicas.",
+    "funcao": "Pode contribuir para a saúde do coração, dos músculos, dos ossos e do bem-estar geral.",
+    "exemplos": [
+      "caminhada",
+      "natação",
+      "dança",
+      "ciclismo"
+    ],
+    "relacionados": [
+      "saude",
+      "sono"
+    ]
+  },
+  {
+    "id": "matematica",
+    "nome": "matemática",
+    "aliases": [
+      "matemática",
+      "matematica",
+      "conta",
+      "calculo",
+      "números",
+      "numeros"
+    ],
+    "tipo": "estudo",
+    "definicao": "Matemática é a área do conhecimento que estuda números, formas, padrões, estruturas e relações.",
+    "funcao": "Ela ajuda a resolver problemas, medir, comparar quantidades e descrever padrões.",
+    "exemplos": [
+      "adição",
+      "subtração",
+      "geometria",
+      "álgebra"
+    ],
+    "relacionados": [
+      "numero",
+      "escola"
+    ]
+  },
+  {
+    "id": "numero",
+    "nome": "número",
+    "aliases": [
+      "número",
+      "numero",
+      "numeros",
+      "quantidade"
+    ],
+    "tipo": "estudo",
+    "definicao": "Número é um conceito usado para representar quantidades, posições, medidas e relações.",
+    "funcao": "Números permitem contar, medir, ordenar e calcular.",
+    "exemplos": [
+      "1",
+      "25",
+      "3,14",
+      "-8"
+    ],
+    "relacionados": [
+      "matematica"
+    ]
+  },
+  {
+    "id": "terra",
+    "nome": "Terra",
+    "aliases": [
+      "terra",
+      "planeta terra",
+      "mundo"
+    ],
+    "tipo": "ciência",
+    "definicao": "A Terra é o terceiro planeta a partir do Sol e o único mundo conhecido que abriga vida.",
+    "funcao": "É o ambiente natural onde vivemos, com água líquida na superfície e uma grande diversidade de ecossistemas.",
+    "exemplos": [
+      "continentes",
+      "oceanos",
+      "atmosfera"
+    ],
+    "relacionados": [
+      "agua",
+      "natureza",
+      "espaco"
+    ]
+  },
+  {
+    "id": "natureza",
+    "nome": "natureza",
+    "aliases": [
+      "natureza",
+      "meio ambiente",
+      "ambiente natural"
+    ],
+    "tipo": "ciência",
+    "definicao": "Natureza é o conjunto de seres vivos, ambientes e fenômenos naturais do planeta.",
+    "funcao": "Os sistemas naturais fornecem condições essenciais à vida, como água, ar, solo e habitats.",
+    "exemplos": [
+      "florestas",
+      "rios",
+      "oceanos",
+      "animais",
+      "plantas"
+    ],
+    "relacionados": [
+      "terra",
+      "agua",
+      "animal",
+      "planta"
+    ]
+  },
+  {
+    "id": "animal",
+    "nome": "animal",
+    "aliases": [
+      "animal",
+      "animais",
+      "bicho",
+      "bichos"
+    ],
+    "tipo": "ciência",
+    "definicao": "Animais são seres vivos do reino Animalia. Eles obtêm energia consumindo matéria orgânica e interagem com o ambiente de várias formas.",
+    "funcao": "Animais participam dos ecossistemas, por exemplo, como polinizadores, predadores, presas e dispersores de sementes.",
+    "exemplos": [
+      "cachorro",
+      "gato",
+      "abelha",
+      "baleia"
+    ],
+    "relacionados": [
+      "natureza",
+      "planta"
+    ]
+  },
+  {
+    "id": "planta",
+    "nome": "planta",
+    "aliases": [
+      "planta",
+      "plantas",
+      "vegetal",
+      "vegetais"
+    ],
+    "tipo": "ciência",
+    "definicao": "Plantas são seres vivos do reino Plantae; muitas produzem seu próprio alimento por fotossíntese.",
+    "funcao": "Plantas participam da produção de oxigênio, da formação de habitats e das cadeias alimentares.",
+    "exemplos": [
+      "árvores",
+      "gramas",
+      "samambaias",
+      "flores"
+    ],
+    "relacionados": [
+      "natureza",
+      "comida",
+      "agua"
+    ]
+  },
+  {
+    "id": "espaco",
+    "nome": "espaço",
+    "aliases": [
+      "espaço",
+      "espaco",
+      "universo",
+      "astronomia",
+      "cosmos"
+    ],
+    "tipo": "ciência",
+    "definicao": "O espaço é a região além da atmosfera terrestre, onde estão a Lua, os planetas, as estrelas e as galáxias.",
+    "funcao": "O estudo do espaço ajuda a compreender a origem, a estrutura e o funcionamento do Universo.",
+    "exemplos": [
+      "Lua",
+      "Marte",
+      "Júpiter",
+      "Via Láctea"
+    ],
+    "relacionados": [
+      "terra",
+      "planeta"
+    ]
+  },
+  {
+    "id": "historia",
+    "nome": "história",
+    "aliases": [
+      "história",
+      "historia",
+      "passado",
+      "acontecimentos historicos"
+    ],
+    "tipo": "estudo",
+    "definicao": "História é o estudo das sociedades humanas e de suas transformações ao longo do tempo.",
+    "funcao": "Ela ajuda a compreender como acontecimentos e decisões do passado influenciam o presente.",
+    "exemplos": [
+      "história do Brasil",
+      "Antiguidade",
+      "Revolução Industrial"
+    ],
+    "relacionados": [
+      "geografia",
+      "escola"
+    ]
+  },
+  {
+    "id": "geografia",
+    "nome": "geografia",
+    "aliases": [
+      "geografia",
+      "lugares",
+      "mapa",
+      "territorio"
+    ],
+    "tipo": "estudo",
+    "definicao": "Geografia estuda os espaços, as paisagens e as relações entre as sociedades e a natureza.",
+    "funcao": "Ela ajuda a entender lugares, mapas, clima, população, território e atividades humanas.",
+    "exemplos": [
+      "mapas",
+      "continentes",
+      "climas",
+      "cidades"
+    ],
+    "relacionados": [
+      "historia",
+      "terra"
+    ]
+  },
+  {
+    "id": "escola",
+    "nome": "escola",
+    "aliases": [
+      "escola",
+      "estudar",
+      "estudo",
+      "aula",
+      "professor",
+      "aluno"
+    ],
+    "tipo": "cotidiano",
+    "definicao": "Escola é um espaço ou instituição dedicado ao ensino e à aprendizagem.",
+    "funcao": "Na escola, estudantes desenvolvem conhecimentos, habilidades e convivência.",
+    "exemplos": [
+      "aulas",
+      "leituras",
+      "experimentos",
+      "atividades"
+    ],
+    "relacionados": [
+      "matematica",
+      "historia",
+      "geografia"
+    ]
+  },
+  {
+    "id": "futebol",
+    "nome": "futebol",
+    "aliases": [
+      "futebol",
+      "bola",
+      "jogar bola"
+    ],
+    "tipo": "esporte",
+    "definicao": "Futebol é um esporte coletivo em que duas equipes tentam marcar gols usando principalmente os pés e outras partes do corpo, exceto os braços e mãos dos jogadores de linha.",
+    "funcao": "O objetivo é marcar mais gols que a equipe adversária dentro das regras da partida.",
+    "exemplos": [
+      "passes",
+      "chutes",
+      "defesas",
+      "gols"
+    ],
+    "relacionados": [
+      "esporte",
+      "jogos"
+    ]
+  },
+  {
+    "id": "musica",
+    "nome": "música",
+    "aliases": [
+      "música",
+      "musica",
+      "som",
+      "cancao",
+      "canção"
+    ],
+    "tipo": "arte",
+    "definicao": "Música é uma forma de arte que organiza sons e silêncios ao longo do tempo.",
+    "funcao": "Pode expressar ideias e emoções, acompanhar atividades e fazer parte de tradições culturais.",
+    "exemplos": [
+      "melodia",
+      "ritmo",
+      "harmonia",
+      "canção"
+    ],
+    "relacionados": [
+      "arte",
+      "cultura"
+    ]
+  },
+  {
+    "id": "cultura",
+    "nome": "cultura",
+    "aliases": [
+      "cultura",
+      "tradicao",
+      "tradição",
+      "costumes"
+    ],
+    "tipo": "sociedade",
+    "definicao": "Cultura é o conjunto de conhecimentos, costumes, valores, expressões artísticas e práticas compartilhadas por grupos humanos.",
+    "funcao": "A cultura transmite conhecimentos e formas de expressão entre pessoas e gerações.",
+    "exemplos": [
+      "línguas",
+      "festas",
+      "músicas",
+      "culinária"
+    ],
+    "relacionados": [
+      "historia",
+      "musica"
+    ]
+  },
+  {
+    "id": "dinheiro",
+    "nome": "dinheiro",
+    "aliases": [
+      "dinheiro",
+      "grana",
+      "moeda",
+      "valor"
+    ],
+    "tipo": "cotidiano",
+    "definicao": "Dinheiro é um meio de troca e uma unidade de valor usado para comprar bens e serviços.",
+    "funcao": "Ele facilita trocas, pagamentos e a comparação de preços.",
+    "exemplos": [
+      "moedas",
+      "notas",
+      "saldo digital"
+    ],
+    "relacionados": [
+      "economia"
+    ]
+  },
+  {
+    "id": "seguranca",
+    "nome": "segurança digital",
+    "aliases": [
+      "segurança digital",
+      "seguranca digital",
+      "seguranca",
+      "privacidade",
+      "senha"
+    ],
+    "tipo": "tecnologia",
+    "definicao": "Segurança digital reúne práticas para proteger dispositivos, contas, informações e dados contra acessos ou usos indevidos.",
+    "funcao": "Ajuda a reduzir riscos como golpes, perda de dados e invasões de contas.",
+    "exemplos": [
+      "senhas únicas",
+      "verificação em duas etapas",
+      "atualizações"
+    ],
+    "relacionados": [
+      "internet",
+      "computador"
+    ]
+  },
+  {
+    "id": "dados",
+    "nome": "dados",
+    "aliases": [
+      "dados",
+      "dado",
+      "informacao",
+      "informações"
+    ],
+    "tipo": "tecnologia",
+    "definicao": "Dados são registros de fatos, medidas ou observações que podem ser organizados e analisados para produzir informação.",
+    "funcao": "Dados ajudam sistemas e pessoas a pesquisar, comparar e tomar decisões.",
+    "exemplos": [
+      "números",
+      "textos",
+      "datas",
+      "imagens"
+    ],
+    "relacionados": [
+      "inteligencia_artificial",
+      "computador"
+    ]
+  },
+  {
+    "id": "site_builder",
+    "nome": "criador de sites",
+    "aliases": [
+      "criador de sites",
+      "criar site",
+      "criador de site",
+      "construtor de sites",
+      "editor de sites"
+    ],
+    "tipo": "tecnologia",
+    "definicao": "Um criador de sites é uma ferramenta que permite montar páginas da web, muitas vezes usando componentes visuais e configurações.",
+    "funcao": "Ajuda a organizar seções, textos, imagens, cores e interações para publicar um site.",
+    "exemplos": [
+      "editores visuais",
+      "construtores por blocos",
+      "editores de código"
+    ],
+    "relacionados": [
+      "site",
+      "html",
+      "css",
+      "javascript"
+    ]
+  }
+]
